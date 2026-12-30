@@ -84,6 +84,8 @@ python -m venv venv
 
 It prints every number above and saves both charts in `images/`.
 
+The notebook from the course project is in [`original/`](original/exploratory_analysis.ipynb), with its first charts and outputs.
+
 ---
 
 Built by [Zuhair Khatib](https://www.linkedin.com/in/zuhair-khatib) in February and March 2026.
